@@ -11,6 +11,8 @@ Confirmed product and system facts only. No open questions. Lessons and pitfalls
 - Track food value by cost per calorie and cost per protein. Grok bot should be able to read the app, populate the grocery list, and suggest recipes.
 - Interoperate with Management, the owner's daily checklist and daily structure app, to avoid logging the same food in two places.
 
+- The app is named Inventory. Its interface uses Times New Roman, a royal blue background, and a chaotic 90s personal website / old desktop software aesthetic; no logo.
+
 ## Implementation
 
 - Node HTTP server (`server.js`) uses built-in SQLite (`node:sqlite`, Node 22.13+) and serves `public/`. `DB_PATH` selects the database; default `data/food.db`.

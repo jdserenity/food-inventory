@@ -2,12 +2,12 @@
 
 ```
 server.js                 # HTTP API, static files, SQLite persistence
-public/index.html         # Pantry interface and forms
+public/index.html         # Inventory interface and forms
 public/app.js             # Interface state and API calls
 public/style.css          # Responsive layout
 public/sw.js              # Offline app-shell cache
 public/manifest.webmanifest, public/icon.svg  # PWA metadata
- test/server.test.js      # API and persistence integration test
+test/server.test.js      # API and persistence integration test
 ```
 
 ```mermaid

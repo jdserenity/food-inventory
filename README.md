@@ -1,4 +1,4 @@
-# Pantry
+# Inventory
 
 Personal food inventory and grocery list. Requires Node.js 22.13 or newer.
 
