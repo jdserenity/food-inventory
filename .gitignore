@@ -16,3 +16,6 @@ coverage/
 .venv/
 __pycache__/
 *.pyc
+
+# Local database
+data/
